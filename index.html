@@ -4,6 +4,7 @@
     <head>
         <title>Quiz para programadores</title>
         <meta name="descripcion" content="Um quiz interativo para testar seus conhecimentos!">
+        <link rel="stylesheet" href="Style.css">
     </head>
     <body>
         <header>
@@ -15,7 +16,7 @@
             <section>
                 <h2>Sobre esse quiz</h2>
                 <p><strong>Este quiz</strong> foi desenvolvido para testar seus conhecimentos em programação, como <em>linguagens de programação</em>, conceitos básicos e mais</p>
-                <p>Você encontraá diferentes tipos de perguntas, incluindo múltipla escolha, texto e perguntas data. <br>Desafie-se com este quiz!</p>
+                <p>Você encontrará diferentes tipos de perguntas, incluindo múltipla escolha, texto e perguntas data. <br>Desafie-se com este quiz!</p>
                 <p>Você poderá encontrar alguns acrômicos como <abbr title="Hypertext Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>, que são comuente usados em questões relacionadas ao desenvolvimento web</p>
             </section>
             <!--PErgunta 1: Múltipla escolha-->
@@ -45,6 +46,87 @@
                 <form></form>
                     <input type="text" id="p2" placeholder="Digite aqui a sua resposta!"> 
                 </form>
+            </section>
+            <!--Pergunta 3: Senha-->
+            <section>
+                <h3>Pergunta 3: Escreva um exemplo de senha forte</h3>
+                <form>
+                    <input type="password" id="p3" name="pergunta 3"
+                    placeholder="Digite a sua senha aqui!">
+                </form>
+            </section>
+            <!--Pergunta 4: Data-->
+            <section>
+                <h3>Pergunta 4: Em que ano o HTML lançou sua primeira versão?</h3>
+                <form><input type="date" id="p4" name="pergunta 4">
+                </form>
+            </section>
+            <!--Pergunta 5: Seleção múltipla-->
+            <section>
+                <h3>Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação?</h3>
+                <form> <input type="checkbox" id="p5a" name="pergunta5" value="JavaScript">
+                <label for="p5a">JavaScript</label><br>
+                <input type="checkbox" id="p5b" name="pergunta5" value="CSS">
+                <label for="p5b">CSS</label><br>
+                <input type="checkbox" id="p5c" name="pergunta5" value="HTML">
+                <label for="p5c">HTML</label><br>
+                <input type="checkbox" id="p5d" name="pergunta5" value="Python">
+                <label for="p5d">Python</label><br>
+                <input type="checkbox" id="p5e" name="pergunta5" value="C#">
+                <label for="p5e">C#</label></form>
+            </section>
+            <!--Pergunta 6: File uplod-->
+            <section>
+                <h3>Pergunta 6: Faça o upload de um arquivo contendo código HTML</h3>
+                <form>
+                    <input type="file" id="p6" name="pergunta6">
+                </form>
+            </section>
+            <!--Pergunta 7: Menu suspenso (Drop down)-->
+            <section>
+                <h3>PErgunta 7: Selecione o atributo do input que define o seu tipo</h3>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value="ID">ID</option>
+                        <option value="Type">Type</option>
+                        <option value="Placeholder">Placeholder</option>
+                        <option value="Select">Select</option>
+                        <option value="Form">Form</option>
+                    </select>
+                </form>
+            </section>
+            <!--Pergunta 8: Input image NEED TO LEARRNNN-->
+            <section>
+            <h3>Pergunta 8: Qual linguagem de programação é representada pelo logotipo abaixo?</h3>
+            <img src="" alt="">
+            </section>
+            <!--Tabela de pontuação-->
+            <section>
+                <h3>Tabela de pontuação</h3>
+                <table border="1">
+                    <thead>
+                        <th>Pontuação</th>
+                        <th>Avaliação</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desista! Cada tentativa é uma oportunidade de você aprender!</td>
+                        </tr>
+                        <tr>
+                            <td>3-4</td>
+                            <td>Poxa... quase lá, que tal mais uma tentativa?</td>
+                        </tr>
+                        <tr>
+                            <td>5-6</td>
+                            <td>Você é um aluno muito esforçado! Parabéns</td>
+                        </tr>
+                        <tr>
+                            <td>7-8</td>
+                            <td>Nota 10!!! Já é profissional </td>
+                        </tr>
+                    </tbody>
+                </table>
             </section>
         </main>
         <footer></footer>
